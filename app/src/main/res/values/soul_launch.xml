@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soul_launch_background">#F0F0F0</color>
+    <bool name="soul_launch_light_bars">true</bool>
+    <style name="SoulLaunchTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/soul_launch_background</item>
+        <item name="android:statusBarColor">@color/soul_launch_background</item>
+        <item name="android:navigationBarColor">@color/soul_launch_background</item>
+        <item name="android:windowLightStatusBar">@bool/soul_launch_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/soul_launch_light_bars</item>
+    </style>
+</resources>
